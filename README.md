@@ -82,9 +82,9 @@ Working examples of agent patterns: web-search agents, custom tools, multi-step 
 <td colspan="2" valign="top">
 
 **[🐧 linux_setups](https://github.com/anhnx000/linux_setups)**<br/>
-<sub>Bash · Ubuntu · ⭐ 11</sub>
+<sub>Bash · Ubuntu</sub>
 
-Ubuntu workstation recipes I maintain: NVIDIA drivers, dev tooling, GNOME setups, and remote access for Claude Code and OpenCode.
+Ubuntu workstation recipes I maintain: GNOME themes, shell and dev tooling, self-hosted web services, phone alerts, and Claude Code setups.
 
 </td>
 </tr>
