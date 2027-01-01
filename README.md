@@ -24,7 +24,7 @@ My range runs end to end: agent architecture, async backend services, model serv
 
 - 🚗 **At work:** tool-using agents for an in-car assistant, where every extra second of latency is felt by the driver.
 - 🦾 **On the side:** running Isaac GR00T policies on a real G1, with safety limits for closed-loop runs.
-- ✍️ **Open source:** [**viet-nhu-nguoi**](https://github.com/anhnx000/viet-nhu-nguoi), a Claude Code skill that makes AI-written Vietnamese read like a person wrote it.
+- ✍️ **Open source:** [**viet-nhu-nguoi**](https://github.com/anhnx000/viet-nhu-nguoi-vietnamese-humanizer), a Claude Code skill that makes AI-written Vietnamese read like a person wrote it.
 
 <table>
   <tr>
@@ -45,7 +45,7 @@ My range runs end to end: agent architecture, async backend services, model serv
 <tr>
 <td width="50%" valign="top">
 
-**[✍️ viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi)**<br/>
+**[✍️ viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi-vietnamese-humanizer)**<br/>
 <sub>Agent Skills · Python · CI</sub>
 
 Agent skill that makes AI-written Vietnamese and English read like a person wrote it, without changing the facts. Ships with a 0–100 AI-voice scanner and a number checker. Works in Claude Code, Codex, Cursor, Gemini CLI, and OpenCode.
