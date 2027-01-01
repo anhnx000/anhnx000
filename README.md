@@ -14,17 +14,13 @@
 
 ---
 
-## 🧑‍💻 About Me
+## About me
 
-I'm **Andy** (Nguyễn Xuân Anh), an AI Engineer at **VinFast** (Vingroup), developing AI agents for in-car virtual assistants. Before that I built service-robot agents at **VinSmartFuture**, multi-agent systems for banking at **VietinBank**, AMD and NVIDIA GPU kernels at **Moreh**, and medical imaging and vehicle data models at **VinBigData**.
+I'm **Andy** (Nguyễn Xuân Anh), an AI Engineer at **VinFast** (Vingroup). I build AI agents for the in-car voice assistant, where the driver feels every extra second of latency. Before that I built service-robot agents at **VinSmartFuture**, multi-agent systems for banking at **VietinBank**, AMD and NVIDIA GPU kernels at **Moreh**, and medical imaging and vehicle data models at **VinBigData**.
 
-I take LLM systems from prototype to production: agents that understand the request, pick the right tool, and answer reliably within a real latency budget.
+I take LLM systems from prototype to production: agents that understand the request, pick the right tool, and answer reliably within a latency budget. I also write the async backend services, serve the models, and work on GPU kernels for both AMD and NVIDIA.
 
-My range runs end to end: agent architecture, async backend services, model serving, and down to **GPU kernels on NVIDIA and AMD**. Outside work I deploy **Vision-Language-Action policies on a Unitree G1 humanoid**.
-
-- 🚗 **At work:** tool-using agents for an in-car assistant, where every extra second of latency is felt by the driver.
-- 🦾 **On the side:** running Isaac GR00T policies on a real G1, with safety limits for closed-loop runs.
-- ✍️ **Open source:** [**viet-nhu-nguoi**](https://github.com/anhnx000/viet-nhu-nguoi-vietnamese-humanizer), a Claude Code skill that makes AI-written Vietnamese read like a person wrote it.
+Outside work I run Isaac GR00T vision-language-action policies on a real Unitree G1 humanoid, with safety limits for closed-loop runs. I also wrote [**viet-nhu-nguoi**](https://github.com/anhnx000/viet-nhu-nguoi-vietnamese-humanizer), an open-source agent skill that makes AI-written Vietnamese read like a person wrote it.
 
 <table>
   <tr>
@@ -38,51 +34,51 @@ My range runs end to end: agent architecture, async backend services, model serv
 
 ---
 
-## 🚀 Featured Projects
+## Projects
 
-> Most of my day-to-day work lives in private company repositories. These public repos are work I do outside that.
+Most of my day-to-day work is in private company repos. These are the public ones I work on outside that.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[✍️ viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi-vietnamese-humanizer)**<br/>
+**[viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi-vietnamese-humanizer)**<br/>
 <sub>Agent Skills · Python · CI</sub>
 
-Agent skill that makes AI-written Vietnamese and English read like a person wrote it, without changing the facts. Ships with a 0–100 AI-voice scanner and a number checker. Works in Claude Code, Codex, Cursor, Gemini CLI, and OpenCode.
+Makes AI-written Vietnamese and English read like a person wrote it, without changing the facts. It comes with a 0–100 AI-voice scanner and a number checker. Works in Claude Code, Codex, Cursor, Gemini CLI, and OpenCode.
 
 </td>
 <td width="50%" valign="top">
 
-**[🦾 unitree-lerobot-anhnx](https://github.com/anhnx000/unitree-lerobot-anhnx)**<br/>
+**[unitree-lerobot-anhnx](https://github.com/anhnx000/unitree-lerobot-anhnx)**<br/>
 <sub>Isaac GR00T · LeRobot · Unitree SDK</sub>
 
-GR00T policies on a real Unitree G1 doing pick-and-place. Open-loop and closed-loop evaluation, async inference with temporal ensembling, and a safety layer for the real robot: joint limits, velocity caps, soft start, emergency stop.
+Runs GR00T pick-and-place policies on a real Unitree G1, with open-loop and closed-loop evaluation and async inference with temporal ensembling. A safety layer handles joint limits, velocity caps, soft start, and emergency stop.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[🥽 cloudxr-vs-ipad](https://github.com/anhnx000/cloudxr-vs-ipad)**<br/>
+**[cloudxr-vs-ipad](https://github.com/anhnx000/cloudxr-vs-ipad)**<br/>
 <sub>Swift · NVIDIA CloudXR · Lua</sub>
 
-Streams XR from a Linux GPU server to an iPad over NVIDIA CloudXR. iOS client with remote record control, GPU-side capture on the server, and Lua tests.
+Streams XR from a Linux GPU server to an iPad over NVIDIA CloudXR. The iOS client has remote record control, and the server captures on the GPU. Tests are in Lua.
 
 </td>
 <td width="50%" valign="top">
 
-**[🤖 ai-agents-masterclass](https://github.com/anhnx000/ai-agents-masterclass)**<br/>
+**[ai-agents-masterclass](https://github.com/anhnx000/ai-agents-masterclass)**<br/>
 <sub>LangGraph · PydanticAI</sub>
 
-Working examples of agent patterns: web-search agents, custom tools, multi-step workflows, and agent graph visualization.
+Working examples of web-search agents, custom tools, multi-step workflows, and agent graph visualization.
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-**[🐧 linux_setups](https://github.com/anhnx000/linux_setups)**<br/>
+**[linux_setups](https://github.com/anhnx000/linux_setups)**<br/>
 <sub>Bash · Ubuntu</sub>
 
 Ubuntu workstation recipes I maintain: GNOME themes, shell and dev tooling, self-hosted web services, phone alerts, and Claude Code setups.
@@ -93,43 +89,49 @@ Ubuntu workstation recipes I maintain: GNOME themes, shell and dev tooling, self
 
 ---
 
-## 💼 Experience
+## Experience
 
-### VinFast — AI Engineer · *Aug 2026 – Present*
+### AI Engineer, VinFast
+*Aug 2026 – Present*
+
 - Develop an LLM **navigation agent** for the in-car voice assistant, covering tool calling, multi-turn dialogue, and end-to-end evaluation.
 - Built a rule-based fast path that skips the LLM for simple requests, cutting **latency** on those turns.
 - Built a self-hosted **RAG/GraphRAG** system for engineering documents with permission-aware search and cited answers.
 
-### VinSmartFuture — AI Engineer · *Jan 2026 – Jul 2026*
+### AI Engineer, VinSmartFuture
+*Jan 2026 – Jul 2026*
+
 - Built a Vietnamese/English **robot receptionist** on LangGraph with intent routing and RAG over Qdrant.
 - Streamed speech and action commands over **SSE** and parsed them mid-generation, so the robot starts acting before it finishes speaking.
 - Put **Cerebras, Azure OpenAI, and self-hosted vLLM** behind one interface, shipped it on Kubernetes, and added Langfuse tracing.
 
-### VietinBank — AI Engineer · *Sep 2024 – Dec 2025*
+### AI Engineer, VietinBank
+*Sep 2024 – Dec 2025*
+
 - Built **multi-agent systems** with tool and data access through **MCP**, deployed on Kubernetes.
 - Built a **Text-to-SQL chatbot** for customer information, with services for chat history and feedback.
 - Mined **100M customer data points** for deep tagging and product matching, and made the pipeline **30× faster**.
 
 <details>
-<summary><b>Earlier roles — Moreh · VinBigData · Hebela</b></summary>
+<summary><b>Earlier roles: Moreh, VinBigData, Hebela</b></summary>
 
 <br/>
 
-**Moreh — AI, GPU Engineer** · *Sep 2023 – Jun 2024*
+**AI, GPU Engineer, Moreh** · *Sep 2023 – Jun 2024*
 - Converted CPU-based functions into GPU kernels and optimized AI model kernels on **AMD GPUs** (HIP/ROCm) and **NVIDIA GPUs** (CUDA).
 - Benchmarked performance and latency across AMD and NVIDIA GPUs, and worked with vLLM for on-premises LLM deployment.
 
-**VinBigData — AI Engineer** · *Apr 2022 – Jul 2023*
+**AI Engineer, VinBigData** · *Apr 2022 – Jul 2023*
 - MS lesion segmentation at **91% accuracy** with **35% fewer parameters**, and a driving-behavior model at **90% accuracy**.
 
-**Hebela — Data Scientist** · *Jun 2021 – Mar 2022*
+**Data Scientist, Hebela** · *Jun 2021 – Mar 2022*
 - Led a team of 4 on product matching across Shopee, Tiki, and Lazada, from crawling to visualization.
 
 </details>
 
 ---
 
-## 🏆 Awards
+## Awards
 
 <div align="center">
 
@@ -146,19 +148,17 @@ Ubuntu workstation recipes I maintain: GNOME themes, shell and dev tooling, self
 
 ---
 
-## 🧠 How I Build AI Systems
+## How I build AI systems
 
-| | |
-| :--- | :--- |
-| **Agent architecture** | Intent routing, multi-agent workflows, tool use, memory, structured outputs, human-in-the-loop |
-| **Latency first** | SSE streaming, acting on partial outputs, provider fallback behind a single LLM interface |
-| **Observability** | Tracing every agent step with Langfuse; evaluating answers before they reach users |
-| **Model serving** | vLLM / ONNX deployment, Nsight Systems profiling, kernel-level tuning when the GPU is the bottleneck |
-| **Robots in the real world** | Open-loop checks before closed-loop runs, hard safety limits, async inference to keep control smooth |
+- I design multi-agent workflows with intent routing, tool use, memory, structured outputs, and human-in-the-loop steps.
+- To keep latency down, I stream over SSE, act on partial outputs, and put provider fallback behind a single LLM interface.
+- I trace every agent step with Langfuse and evaluate answers before they reach users.
+- I deploy models with vLLM and ONNX, profile with Nsight Systems, and tune kernels when the GPU is the bottleneck.
+- On real robots, I run open-loop checks before closed-loop runs, set hard safety limits, and use async inference to keep control smooth.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech stack
 
 <div align="center">
 
@@ -201,9 +201,9 @@ Ubuntu workstation recipes I maintain: GNOME themes, shell and dev tooling, self
 
 ---
 
-## 🤝 Let's Connect
+## Get in touch
 
-Open to **Senior AI Engineer**, **AI Agent Engineer**, **LLM/Backend Engineer**, and **Applied AI** roles, especially where latency and reliability are real engineering constraints.
+I'm open to **Senior AI Engineer**, **AI Agent Engineer**, **LLM/Backend Engineer**, and **Applied AI** roles, especially where latency and reliability are real constraints. Email me at [xuananhbka@gmail.com](mailto:xuananhbka@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/anhnx000/).
 
 <div align="center">
 
