@@ -16,7 +16,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm **Andy** (Nguyễn Xuân Anh), an AI Engineer at **Vingroup**, developing AI Agents for in-car virtual assistants. I previously worked as an AI Researcher at **VinBigdata** and a Data Scientist at **VietinBank**, researching and developing models on vehicle data and AI Agent applications in banking.
+I'm **Andy** (Nguyễn Xuân Anh), an AI Engineer at **VinFast** (Vingroup), developing AI agents for in-car virtual assistants. Before that I built service-robot agents at **VinSmartFuture**, multi-agent systems for banking at **VietinBank**, AMD and NVIDIA GPU kernels at **Moreh**, and medical imaging and vehicle data models at **VinBigData**.
 
 I take LLM systems from prototype to production: agents that understand the request, pick the right tool, and answer reliably within a real latency budget.
 
@@ -28,10 +28,11 @@ My range runs end to end: agent architecture, async backend services, model serv
 
 <table>
   <tr>
-    <td align="center" width="25%"><h3>100M</h3><sub>customer records processed<br/>in one ML pipeline</sub></td>
-    <td align="center" width="25%"><h3>30×</h3><sub>faster pipeline<br/>after optimization</sub></td>
-    <td align="center" width="25%"><h3>35%</h3><sub>smaller model at<br/>91% segmentation accuracy</sub></td>
-    <td align="center" width="25%"><h3>🥇</h3><sub>Champion, HUST Vietnam<br/>Logistics Young Talent</sub></td>
+    <td align="center" width="20%"><h3>100M</h3><sub>customer records processed<br/>in one ML pipeline</sub></td>
+    <td align="center" width="20%"><h3>30×</h3><sub>faster pipeline<br/>after optimization</sub></td>
+    <td align="center" width="20%"><h3>35%</h3><sub>smaller model at<br/>91% segmentation accuracy</sub></td>
+    <td align="center" width="20%"><h3>🥈</h3><sub>First Runner-Up, FPT AI<br/>Open Hackathon 2025</sub></td>
+    <td align="center" width="20%"><h3>🥇</h3><sub>Champion, HUST Vietnam<br/>Logistics Young Talent</sub></td>
   </tr>
 </table>
 
@@ -94,31 +95,54 @@ Ubuntu workstation recipes I maintain: GNOME themes, shell and dev tooling, self
 
 ## 💼 Experience
 
-### Vingroup — AI Engineer · *Present*
-In-car virtual assistant.
-- Build AI agent capabilities that connect driver requests to vehicle features and services, with a focus on tool use, response reliability, and low-latency interaction.
+### VinFast — AI Engineer · *Aug 2026 – Present*
+- Develop an LLM **navigation agent** for the in-car voice assistant, covering tool calling, multi-turn dialogue, and end-to-end evaluation.
+- Built a rule-based fast path that skips the LLM for simple requests, cutting **latency** on those turns.
+- Built a self-hosted **RAG/GraphRAG** system for engineering documents with permission-aware search and cited answers.
 
-### Service robotics & financial services — AI Engineer
-- Designed a Vietnamese/English **robot receptionist** on LangGraph with specialized agents, RAG, and real-time mission generation.
-- Streamed speech and action commands over **SSE** and parsed actions as they arrived, so the robot started moving before the full response was finished.
-- Put **Cerebras, Azure OpenAI, and self-hosted vLLM** behind one interface, shipped it on Docker/Kubernetes, and added Langfuse tracing.
-- Built **multi-agent and MCP systems** for enterprise use, including Text-to-SQL and services for conversation history and user feedback.
+### VinSmartFuture — AI Engineer · *Jan 2026 – Jul 2026*
+- Built a Vietnamese/English **robot receptionist** on LangGraph with intent routing and RAG over Qdrant.
+- Streamed speech and action commands over **SSE** and parsed them mid-generation, so the robot starts acting before it finishes speaking.
+- Put **Cerebras, Azure OpenAI, and self-hosted vLLM** behind one interface, shipped it on Kubernetes, and added Langfuse tracing.
+
+### VietinBank — AI Engineer · *Sep 2024 – Dec 2025*
+- Built **multi-agent systems** with tool and data access through **MCP**, deployed on Kubernetes.
+- Built a **Text-to-SQL chatbot** for customer information, with services for chat history and feedback.
+- Mined **100M customer data points** for deep tagging and product matching, and made the pipeline **30× faster**.
 
 <details>
-<summary><b>Earlier roles — Moreh · VinBigData · Large-scale ML</b></summary>
+<summary><b>Earlier roles — Moreh · VinBigData · Hebela</b></summary>
 
 <br/>
 
-**Moreh — GPU / ML Engineer**
-- Optimized model kernels and benchmarked workloads across NVIDIA and AMD GPUs.
+**Moreh — AI, GPU Engineer** · *Sep 2023 – Jun 2024*
+- Converted CPU-based functions into GPU kernels and optimized AI model kernels on **AMD GPUs** (HIP/ROCm) and **NVIDIA GPUs** (CUDA).
+- Benchmarked performance and latency across AMD and NVIDIA GPUs, and worked with vLLM for on-premises LLM deployment.
 
-**VinBigData — AI Engineer**
-- Medical imaging and driving-behavior models; MS lesion segmentation at **91% accuracy** with a **35% smaller** base model.
+**VinBigData — AI Engineer** · *Apr 2022 – Jul 2023*
+- MS lesion segmentation at **91% accuracy** with **35% fewer parameters**, and a driving-behavior model at **90% accuracy**.
 
-**Large-scale ML**
-- Processed **100M customer records** for deep tagging and product matching and made the pipeline **30× faster**.
+**Hebela — Data Scientist** · *Jun 2021 – Mar 2022*
+- Led a team of 4 on product matching across Shopee, Tiki, and Lazada, from crawling to visualization.
 
 </details>
+
+---
+
+## 🏆 Awards
+
+<div align="center">
+
+<a href="https://www.facebook.com/tuyendungVTB/posts/pfbid02BRigDSVDv2mU6RhcynXfjfveCjGX3cjJ5n5ihdEhVXLe4Ssonn8zC7bGi4d8tBenl"><img src="fpt-ai-open-hackathon-2025.jpg" width="640" alt="VietinBank BDA team holding the First Runner-Up board at FPT AI Open Hackathon 2025"/></a>
+
+<sub>VietinBank BDA team at FPT AI Open Hackathon 2025, Hanoi</sub>
+
+</div>
+
+- 🥈 **First Runner-Up**, [FPT AI Open Hackathon 2025](https://www.facebook.com/tuyendungVTB/posts/pfbid02BRigDSVDv2mU6RhcynXfjfveCjGX3cjJ5n5ihdEhVXLe4Ssonn8zC7bGi4d8tBenl), co-organized by FPT and NVIDIA, with the VietinBank BDA team
+- 🥇 **Champion**, HUST Vietnam Logistics Young Talent
+- 🥉 **Second Runner-Up**, [ART Hackathon](https://www.linkedin.com/feed/update/urn:li:activity:6818063053377019904/)
+- 🥉 **Third Place**, IBM Hackathon
 
 ---
 
